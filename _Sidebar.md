@@ -1,0 +1,6 @@
+* [Home](Home)
+* [Bill of Materials (BOM)](Bill-of-Materials)
+* [Module 1: Force Plate](Module-1-Force-Plate)
+* [Module 2: ESP32 EMG](Module-2-ESP32-EMG)
+* [Module 3: Camera & Raspberry Pi](Module-3-Camera-and-Raspberry-Pi)
+* [Module 4: Software Installation](Module-4-Software-Installation)
